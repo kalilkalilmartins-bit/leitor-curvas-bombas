@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: leitor-curvas-bombas
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: 8501
